@@ -1,5 +1,7 @@
 # azure-infrastructure
 
+**Live site:** [https://gerardrecinto.github.io/azure-infrastructure/](https://gerardrecinto.github.io/azure-infrastructure/)
+
 ![Azure Infrastructure logo](docs/assets/logo.svg)
 
 ![Terraform](https://img.shields.io/badge/Terraform-1.7%2B-7B42BC?logo=terraform&logoColor=white)
